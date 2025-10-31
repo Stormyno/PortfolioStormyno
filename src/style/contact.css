@@ -1,0 +1,22 @@
+.input{
+    height:30px;
+    width:225px;
+    border:1px solid beige;
+    margin-left:25px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+.bouton{
+    height: 40px;
+    width:125px;
+    border: 1px solid #FFF;
+    border-radius: 13px;
+    cursor: pointer;
+}
+.bouton:hover{
+    color:black;
+    background-color: #fff;
+}
+#forminput{
+    border:1px red solid;
+}

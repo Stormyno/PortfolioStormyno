@@ -1,0 +1,21 @@
+#div1{
+    background-image: url('../image/1.jpg');
+    background-size: cover;
+    
+}
+#div2{
+    background-image: url('../image/2.jpg');
+    background-size: cover;
+    
+}
+#div3{
+    background-image: url('../image/3.jpg');
+    
+    background-size: cover;
+}
+#div4{
+    background-image: url('../image/4.jpg');
+    background-size: cover;
+   
+    
+}

@@ -1,0 +1,24 @@
+/* cette feulle est pour le header et footer */
+/* header */
+.link {
+    margin-left:25px;
+    margin-right:25px;
+}
+.link:hover{
+    color:red;
+}
+#header{
+    position: fixed;
+    top:0;
+}
+/* footer */
+.footer{
+    height:80px;
+    background-color: #000;
+    padding-top:25px;
+    padding-left:25px;
+    font-weight: bold;
+    /* position: fixed;
+    bottom: 0; */
+    width:100%;
+}
